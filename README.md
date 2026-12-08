@@ -75,7 +75,7 @@ Delays in fully implementing ARIES have resulted in delays processing applicatio
 ## Our Proposition
 We have moved away from a legacy "Big Bang" waterfall acquisitions process to a more modular approach, emphasizing user centered design, agile product development, and DevOps practices. We believe doing this will incrementally improve the current situation in a measurable and sustainable way, and eventually allow the continued migration of programs away from the EIS system and onto something more modern, flexible and maintainable.
 
-We will know we are successful if we can increase worker productivity and if benefits are being provided in a timely manner to those who are eligible. An early win demonstrating to State workers and the Legislature that we are moving in the right direction occurred with the implementation of the [United Search Feature](https://github.com/AlaskaDHSS/RFP-Search-Unification)
+We will know we are successful if we can increase worker productivity and if benefits are being provided in a timely manner to those who are eligible. An early win demonstrating to State workers and the Legislature that we are moving in the right direction occurred with the implementation of the [United Search Feature](https://github.com/akhealth/RFP-Search-Unification)
 
 ## Risks
 
@@ -105,12 +105,12 @@ We will know we are successful if we can increase worker productivity and if ben
   - [x] Funding strategy
   - [x] Market research and vendor outreach
   - [x] Acquisition strategy
-  - [x] [DevOps MVP](https://github.com/AlaskaDHSS/DevSecOpsMvp)
+  - [x] [DevOps MVP](https://github.com/akhealth/DevSecOpsMvp)
   - [x] [Technical prototyping](technical-prototyping.md)
-- [X] [Draft solicitation documents and vendor outreach](https://github.com/AlaskaDHSS/EIS-Modernization/wiki)
-- [X] First solicitation - RFP released November 3, 2017 (https://github.com/AlaskaDHSS/RFP-Search-Unification)
+- [X] [Draft solicitation documents and vendor outreach](https://github.com/akhealth/EIS-Modernization/wiki)
+- [X] First solicitation - RFP released November 3, 2017 (https://github.com/akhealth/RFP-Search-Unification)
 - [X] Award first contract
-- [ ] Subsequent acquisition(s) - [In progress](https://github.com/AlaskaDHSS/EIS-Modernization/issues)
+- [ ] Subsequent acquisition(s) - [In progress](https://github.com/akhealth/EIS-Modernization/issues)
 - [ ] Regular Roadmap updates - In progress
 
 ## Ongoing Strategic Concerns
@@ -141,7 +141,7 @@ Key documents
 
 * [2/28/17-3/2/17 Initial workshop findings](https://app.mural.co/t/dhssalaska0106/m/dhssalaska0106/1576183591439/09f86a74829ad590d598995285303d59e5b86f3c) (Private)
 * [Modular product design strategy](modular-experience.md)
-* [Usability Research](https://github.com/AlaskaDHSS/EIS-Modernization/blob/master/UsabilityResearch.md)
+* [Usability Research](https://github.com/akhealth/EIS-Modernization/blob/master/UsabilityResearch.md)
 
 
 ## System Information (User account must be granted by the State of Alaska)
@@ -155,6 +155,6 @@ See our [How we Work document](how-we-work.md) for more about how we work with e
 
 ## Contributing to this repo
 * Read the [CONTRIBUTING](CONTRIBUTING.md) Policy
-* Questions or suggestions? Open a [new issue](https://github.com/18F/alaska-dhss-modernization/issues) to ask or suggest.
+* Questions or suggestions? Open a [new issue](https://github.com/akhealth/EIS-Modernization/issues) to ask or suggest.
 * Want to send us a change? Create a [new pull request](https://help.github.com/articles/creating-a-pull-request/).
 

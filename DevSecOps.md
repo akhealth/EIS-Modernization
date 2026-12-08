@@ -1,10 +1,10 @@
 # DevSecOps
 
-We [spiked](https://en.wikipedia.org/wiki/Spike_(software_development)) on a number of approaches to Cloud and DevOps, our learnings are in the [DevSecOpsMVP](https://github.com/AlaskaDHSS/DevSecOpsMvp) repository. 
+We [spiked](https://en.wikipedia.org/wiki/Spike_(software_development)) on a number of approaches to Cloud and DevOps, our learnings are in the [DevSecOpsMVP](https://github.com/akhealth/DevSecOpsMvp) repository. 
 Here are a couple documents from that repo that provide a good overview of our approach and our work so far.
 
-- [README.md](https://github.com/AlaskaDHSS/DevSecOpsMvp/blob/master/README.md)
-- [DevSecOps.md](https://github.com/AlaskaDHSS/DevSecOpsMvp/blob/master/DevSecOps.md)
+- [README.md](https://github.com/akhealth/DevSecOpsMvp/blob/master/README.md)
+- [DevSecOps.md](https://github.com/akhealth/DevSecOpsMvp/blob/master/DevSecOps.md)
 
 ## Environment
 
@@ -15,7 +15,7 @@ We are targeting
 - [Microsoft Azure App Service](https://azure.microsoft.com/en-us/services/app-service/) Platform-as-a-Service for application environments
 - Utilizing the State of Alaska's existing Enterprise Service Bus (ESB) for accessing on-premises data sources.
 
-We prefer development environments to be virtualized using something like [Docker](https://www.docker.com/). See the [running-locally section of our prototype README](https://github.com/AlaskaDHSS/ProtoWebApi#running-locally) for more information.
+We prefer development environments to be virtualized using something like [Docker](https://www.docker.com/). See the [running-locally section of our prototype README](https://github.com/akhealth/ProtoWebApi#running-locally) for more information.
 
 ## CI/CD Pipeline
 
@@ -24,7 +24,7 @@ We use
 - [Azure DevOps](https://alaskadhss.visualstudio.com/) for Source Code Management, Continuous Integration, and Continuous Deployment
 - [Git](https://git-scm.com/) for source control
 
-More info about our current Azure DevOps setup is in the [DevSecOpsMVP repo vsts folder](https://github.com/AlaskaDHSS/DevSecOpsMvp/tree/master/vsts).  
+More info about our current Azure DevOps setup is in the [DevSecOpsMVP repo vsts folder](https://github.com/akhealth/DevSecOpsMvp/tree/master/vsts).  
 
 ## Culture 
 

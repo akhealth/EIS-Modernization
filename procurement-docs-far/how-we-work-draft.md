@@ -77,7 +77,7 @@ New features must have functional definitions of the thing that they are to perf
 
 ### Pull Request Process
 
-Documented in our [DevSecOpsMVP repo](https://github.com/AlaskaDHSS/DevSecOpsMvp/blob/master/vsts/GitBranchingStrategy.md).
+Documented in our [DevSecOpsMVP repo](https://github.com/akhealth/DevSecOpsMvp/blob/master/vsts/GitBranchingStrategy.md).
 
 ### Code Review Process
 
@@ -152,5 +152,5 @@ We use the [Microsoft Teams](https://teams.microsoft.com/l/team/19%3a3ac701697e2
 ## Processes
 
 #### DevSecOps
-We rely on [DevSecOps](https://github.com/AlaskaDHSS/acq-alaska-dhss-modernization/blob/master/DevSecOps.md) for automation and monitoring of code integration, testing, and deployment. Our DevSecOps pipeline is built atop VSTS (not GitHub) for deployment to Azure. We practice continuous integration, continuous deployment, and continuous testing (including security testing). All new code has tests developed simultaneously, with cumulative test coverage of not less than 90%. See “Accepting Vendor Work” for more.
-For details, see our [“Why DevSecOps?” document](https://github.com/AlaskaDHSS/DevSecOpsMvp/blob/master/DevSecOps.md), in Github.
+We rely on [DevSecOps](https://github.com/akhealth/EIS-Modernization/blob/master/DevSecOps.md) for automation and monitoring of code integration, testing, and deployment. Our DevSecOps pipeline is built atop VSTS (not GitHub) for deployment to Azure. We practice continuous integration, continuous deployment, and continuous testing (including security testing). All new code has tests developed simultaneously, with cumulative test coverage of not less than 90%. See “Accepting Vendor Work” for more.
+For details, see our [“Why DevSecOps?” document](https://github.com/akhealth/DevSecOpsMvp/blob/master/DevSecOps.md), in Github.

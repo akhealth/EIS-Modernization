@@ -477,7 +477,7 @@ also expect you to clone Git repositories from our ALM solution,
 complete work and deliver that work regularly by pushing branches and
 submitting pull requests. This is outlined in detail in our DevSecOpsMVP
 repository’s [Git Branching
-Strategy](https://github.com/AlaskaDHSS/DevSecOpsMvp/blob/master/vsts/GitBranchingStrategy.md).
+Strategy](https://github.com/akhealth/DevSecOpsMvp/blob/master/vsts/GitBranchingStrategy.md).
 
 #### Requirement
 

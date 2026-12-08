@@ -16,7 +16,7 @@ Alaska Department of Health (DOH) is developing a modern, integrated eligibility
 
 Implementing our project’s vision can be decomposed into 4 work levels for execution:  Goal/Outcome -> Epics -> Features -> User Stories
 
-![Worklevels](https://github.com/AlaskaDHSS/EIS-Modernization/blob/master/assets/worklevels.png)
+![Worklevels](https://github.com/akhealth/EIS-Modernization/blob/master/assets/worklevels.png)
 
 Product Teams will be responsible for developing the Features and User Stories needed to address the Goal/Outcome assigned.
 These elements will combine in an iterative process that will better meet our changing landscape of regulatory requirements and technical specifications. 

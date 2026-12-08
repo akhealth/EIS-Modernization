@@ -5,7 +5,7 @@ As part of the effort to modernize its existing public benefit
 eligibility systems, the State of Alaska DHSS has adopted a modular
 procurement strategy, and is using Github to develop and release
 [procurement
-documents](https://github.com/AlaskaDHSS/RFP-Search-Unification) and
+documents](https://github.com/akhealth/RFP-Search-Unification) and
 solicit comments / feedback from the vendor community.
 
 There are a number of [notable examples](https://agile-bpa.18f.gov/) where
@@ -74,7 +74,7 @@ Instead of trying to keep documents on the state’s vendor website in sync with
 
 ### Provide Clearer Guidance Upfront on Contributing
 
-To better ensure that vendors understand when and how to offer comments or suggestions, the state and 18F should develop a [clearer set of guidelines](https://github.com/AlaskaDHSS/RFP-Search-Unification/blob/master/CONTRIBUTING.md) on contributing that better ensures vendors understand the “rules of the road.” This is particularly important if the representatives from vendor firms are less familiar with Github and contributing to open source projects.
+To better ensure that vendors understand when and how to offer comments or suggestions, the state and 18F should develop a [clearer set of guidelines](https://github.com/akhealth/RFP-Search-Unification/blob/master/CONTRIBUTING.md) on contributing that better ensures vendors understand the “rules of the road.” This is particularly important if the representatives from vendor firms are less familiar with Github and contributing to open source projects.
 
 ### Simplify the Process for Notification of Changes 
 
@@ -84,7 +84,7 @@ In addition, a more standard listserv or mailing list for vendors might help cut
 
 ### Rethink use of Github’s Wiki Feature
 
-The state may want to rethink the use of Github’s Wiki feature, which was used to [post updates](https://github.com/AlaskaDHSS/EIS-Modernization/wiki) for vendors during the development of the first RFP. Github’s wiki feature offers limited ways to be notified when changes are made (though it is possible to [subscribe to an Atom feed](https://github.com/AlaskaDHSS/EIS-Modernization/wiki.atom), this feature is not well publicized and might not be practical for those participating from vendor companies).
+The state may want to rethink the use of Github’s Wiki feature, which was used to [post updates](https://github.com/akhealth/EIS-Modernization/wiki) for vendors during the development of the first RFP. Github’s wiki feature offers limited ways to be notified when changes are made (though it is possible to [subscribe to an Atom feed](https://github.com/akhealth/EIS-Modernization/wiki.atom), this feature is not well publicized and might not be practical for those participating from vendor companies).
 
 One issue with the use of a Github wiki during the development of the first RFP is that the documents were initially developed in a project-level repository (while they were still in draft form) and then were migrated to a standalone repository at the time of RFP release. The wiki for vendor updates remained in the original, project-level repository, potentially creating a disconnect. If a github wiki is used in subsequent procurements, it should reside within the same repository as the RFP documents, and it should be clearly communicated to vendors that it will be the vehicle for communicating changes.
 

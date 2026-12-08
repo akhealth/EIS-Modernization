@@ -14,7 +14,7 @@ Marketplace (FFM).
 
 The background for this project as a whole is
 detailed in the project README in DHSS primary [GitHub
-Repo](https://github.com/AlaskaDHSS/acq-alaska-dhss-modernization/blob/master/README.md).
+Repo](https://github.com/akhealth/EIS-Modernization/blob/master/README.md).
 For this solicitation we plan to take the lessons we have learned in our
 first procurement and apply them to our processes. The ARIES system
 connects to the Federally Facilitated Marketplace (Healthcare.gov) to
