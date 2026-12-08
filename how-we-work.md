@@ -29,7 +29,7 @@ This team will participate in all scrum ceremonies in service of prioritizing, d
 
 ## Meetings
 
-There are three basic meeting rhythms: daily standups, agile sprint rituals, and the Scrum of Scrums. The sprint duration will be determined by the development team's leadership in consideration of the work to be done and the resources available. A sprint typically lasts 2–4 weeks, and agile sprint rituals are performed at the beginning and end of each sprint.
+There are three basic meeting rhythms: daily standups, agile sprint rituals, and the Scrum of Scrums. The sprint duration will be determined by the development team's leadership in consideration of the work to be done and the resources available. The standard sprint length is two weeks, and agile sprint rituals are performed at the beginning and end of each sprint.
 
 We hold regular, tight 15-minute standups, at a frequency decided by the team.
 
