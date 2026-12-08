@@ -68,7 +68,7 @@ Our ultimate goal is increased productivity as we move DPA workers into a modern
 For each feature implemented, agile methodology implements user testing as a critical first step of each development phase. Each sprint, or period of design and development work, is dependent on user input to drive the design of the feature. 
 This user research is to discover whether the work completed in the previous sprint meets the user needs. We discover what works, what needs to be changed, and what may be added to make it better, according to the users who will use the feature.
 
- ![UsabilityResearchDiagram](https://github.com/AlaskaDHSS/EIS-Modernization/blob/master/assets/discovercadence.png)
+ ![UsabilityResearchDiagram](https://github.com/akhealth/EIS-Modernization/blob/master/assets/discovercadence.png)
 
 ### Usability and User Acceptance Testing
 Please note that **Usability Research** is not **User Acceptance Testing**.   Acceptance Testing is completed near the end of the design process. It is generally used for the developers to prove to the client that the project, or feature is complete according to the acceptance criteria, and ready to implement.  Usability Research is about measuring how easy the developed software is for their users. Usability testing is effectively needed to begin at the earliest of the design phase in the software development lifecycle (SDLC). It assists with the design of the feature or increment. 
@@ -115,7 +115,7 @@ These sessions delivery format may be conducted using the following methods:
 
 User responses for all methods used in Discovery will be documented in a Usability Review document. A summary, or synthesis of all user sessions for that sprint, will be constructed based on analysis of that sprint’s discovery session’s documentation. The synthesis findings will be used to direct the development needed for the next sprint.
 
-User participants in all documentation will be anonymized to allow users [freedom of expression](https://github.com/AlaskaDHSS/EIS-Modernization/blob/master/how-we-work.md#design-research). 
+User participants in all documentation will be anonymized to allow users [freedom of expression](https://github.com/akhealth/EIS-Modernization/blob/master/how-we-work.md#design-research). 
 
 The **Usability Review** document will contain:
 - Date, Session participants (“SME1” for user participants, names for conductors)

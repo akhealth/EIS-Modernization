@@ -12,7 +12,7 @@ Ultimately, the state’s investment should be measured in working software, not
 
 ### Working in the open
 
-We [embrace](https://github.com/AlaskaDHSS/EIS-Modernization/blob/master/how-we-work.md#principles) the use of open source software, and share the code that is developed as part of this effort openly in public repositories. This will help us reduce overdependence on a single vendor, will help us build trust with the vendor partners that we work with and foster reuse both within the State of Alaska, and with other states. 
+We [embrace](https://github.com/akhealth/EIS-Modernization/blob/master/how-we-work.md#principles) the use of open source software, and share the code that is developed as part of this effort openly in public repositories. This will help us reduce overdependence on a single vendor, will help us build trust with the vendor partners that we work with and foster reuse both within the State of Alaska, and with other states. 
 
 ### Breaking up work into modules
 

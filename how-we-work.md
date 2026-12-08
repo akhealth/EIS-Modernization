@@ -47,7 +47,7 @@ We recognize that the DPA field staff will be critical to helping us develop sol
 * Synthesized notes and conclusions (still anonymous) can be shared publicly, including on Azure DevOps/GitHub as they are fully decontextualized.
 * Non-researchers on the product team can and should be involved with research.
 * Only research facilitators/observers can be included in synthesis.
-* We will inform research participants of these matters at the beginning of research sessions and ask for their consent. See [Research Participant Agreement](https://github.com/AlaskaDHSS/EIS-Modernization/blob/master/assets/20220627Design_Research_Participant_Agreement_ARIES.pdf). 
+* We will inform research participants of these matters at the beginning of research sessions and ask for their consent. See [Research Participant Agreement](https://github.com/akhealth/EIS-Modernization/blob/master/assets/20220627Design_Research_Participant_Agreement_ARIES.pdf). 
 * An overview of our approach to user research, driven by usability testing, is [here](UsabilityResearch.md)
 
 ## Definition of Done
@@ -109,7 +109,7 @@ Documented in our [Code Review Process](code-review.md).
 ### DevSecOps
 
 We rely on [DevSecOps](DevSecOps.md) for automation and monitoring of code integration, testing, and deployment. Our DevSecOps pipeline is built atop Azure DevOps (not GitHub) for deployment to Azure. We practice continuous integration, continuous deployment, and continuous testing (including security testing). All new code has tests developed simultaneously, with cumulative test coverage of not less than 90%. See “Accepting Vendor Work” for more.
-For details, see our [“Why DevSecOps?” document](https://github.com/AlaskaDHSS/DevSecOpsMvp/blob/master/DevSecOps.md), in Github.
+For details, see our [“Why DevSecOps?” document](https://github.com/akhealth/DevSecOpsMvp/blob/master/DevSecOps.md), in Github.
 
 ## Tools
 

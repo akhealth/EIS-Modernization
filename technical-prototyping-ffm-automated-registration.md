@@ -16,7 +16,7 @@ The list of risks below should be considered preliminary. Refinement of the item
 | Description  | Criticality (1 - 5)* | Status  |
 |---|---|---|
 | Accessing and modifying existing batch jobs that move applications received from the FFM through the ARIES system  | 5  | Not yet started  |
-| Successfully matching applicants that come in through the FFM with existing demogrphic data (in the [MCI](https://github.com/AlaskaDHSS/RFP-Search-Unification/blob/master/4-Prototype-Findings.md#components)) and associating them with existing applications (if they exist)  | 5  | Not yet started  |
+| Successfully matching applicants that come in through the FFM with existing demogrphic data (in the [MCI](https://github.com/akhealth/RFP-Search-Unification/blob/master/4-Prototype-Findings.md#components)) and associating them with existing applications (if they exist)  | 5  | Not yet started  |
 | Establishing a development environment to support the testing of modifications to the batch jobs and other components that might need to be modified to support this work.  | 4  | In progress  |
 | Understanding more fully the process of how FFM appications populate the staging table and, more broadly the boundaries between different system components (Quartz scheduler, Mule ESB, etc.)  |  3 | Not yet started  |
 
