@@ -29,13 +29,13 @@ This team will participate in all scrum ceremonies in service of prioritizing, d
 
 ## Meetings
 
-There are three basic meeting rhythms: daily standups, agile sprint rituals, and the scrum of scrums. The sprint duration will be determined by the development team's leadership in consideration of the work to be done, and the resources available. The duration of a sprint is typically 2-4 weeks,  agile sprint rituals are performed at the beginning and end of the sprint. The ‘Scrum of Scrums’ is generally held monthly to provide cross squad visibility and ensure alignment across vendors and projects; however, the frequency may vary based upon need.
+There are three basic meeting rhythms: daily standups, agile sprint rituals, and the Scrum of Scrums. The sprint duration will be determined by the development team's leadership in consideration of the work to be done and the resources available. A sprint typically lasts 2–4 weeks, and agile sprint rituals are performed at the beginning and end of each sprint.
 
 We hold regular, tight 15-minute standups, at a frequency decided by the team.
 
 As each sprint ritual begins, we conduct backlog grooming (prioritizing work in the backlog) and sprint planning (define the work to be done over the next sprint). Each sprint ends with a sprint review (demonstrate work done and accept or reject that work) and a sprint retrospective (retro). In the sprint retro, we review how the sprint went as far as people, relationships, processes and tools, identifying what went well and ways that we can improve quality and effectiveness.
 
-The Scrum of Scrums (SoS) is a technique for scaling Agile to large projects, where representatives (ambassadors) from multiple Scrum teams meet regularly — to coordinate work, manage dependencies, and remove obstacles. This "meta Scrum" ensures alignment across teams, typically lasting 15 to 60 minutes. The frequency of the SoS meetings may vary based upon the need; during phases of the project where cross vendor dependencies are higher the SoS frequency increases.
+The Scrum of Scrums (SoS) brings together representatives from each squad to coordinate work, manage dependencies, and remove obstacles, providing cross-squad visibility and alignment across vendors and projects. It typically lasts 15 to 60 minutes and is generally held monthly. The frequency varies with need: during phases of the project with more cross-vendor dependencies, the SoS meets more often.
 
 All meetings are held via video teleconference. A telephone bridge is maintained as a backup method of connecting, but participants are encouraged strongly to join via desktop webcam.
 
